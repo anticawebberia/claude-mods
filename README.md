@@ -14,6 +14,8 @@ Si aggiorna da sola dopo ogni turno.
 
 ## Installazione
 
+Guida passo passo: [GUIDA.md](GUIDA.md).
+
 Al prompt di una sessione Claude Code nel terminale:
 
 ```
