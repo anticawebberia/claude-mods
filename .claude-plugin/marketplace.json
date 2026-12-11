@@ -1,0 +1,11 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "anticawebberia" },
+  "plugins": [
+    {
+      "name": "context-meter",
+      "source": "./plugins/context-meter",
+      "description": "Mostra token usati e dimensione del contesto della chat corrente, limiti 5h/7gg e costo stimato"
+    }
+  ]
+}
