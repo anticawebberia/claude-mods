@@ -2,7 +2,7 @@
 
 Mod per Claude Code.
 
-## context-meter
+## ZacMeter (`zac-meter`)
 
 Una riga sopra il prompt e una voce nella status line con:
 
@@ -17,7 +17,7 @@ Si aggiorna da sola dopo ogni turno.
 Al prompt di una sessione Claude Code nel terminale:
 
 ```
-/plugin install context-meter --marketplace anticawebberia/claude-mods
+/plugin install zac-meter --marketplace anticawebberia/claude-mods
 ```
 
 Rispondi `y` per aggiungere il marketplace e scegli lo scope **user** per averla in tutte le sessioni.
@@ -25,7 +25,7 @@ Rispondi `y` per aggiungere il marketplace e scegli lo scope **user** per averla
 Da shell:
 
 ```
-claude plugin install context-meter --marketplace anticawebberia/claude-mods
+claude plugin install zac-meter --marketplace anticawebberia/claude-mods
 ```
 
 Nell'app desktop, dove `/plugin` non è disponibile: clicca **+** accanto al prompt, poi **Plugins**, **Add marketplace** con `anticawebberia/claude-mods`, poi **Add plugin**.

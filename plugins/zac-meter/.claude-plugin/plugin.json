@@ -1,0 +1,1 @@
+{ "name": "zac-meter", "version": "0.2.0", "description": "ZacMeter: token e dimensione del contesto della chat corrente, limiti 5h/7gg e costo stimato", "license": "MIT", "types": "./types/index.d.ts" }

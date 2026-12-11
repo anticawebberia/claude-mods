@@ -10,6 +10,6 @@ export type Meter = {
 
 declare module 'claude-code' {
   interface PluginState {
-    'context-meter': { meter: Meter | null }
+    'zac-meter': { meter: Meter | null }
   }
 }

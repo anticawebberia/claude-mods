@@ -1,1 +1,0 @@
-{ "name": "context-meter", "version": "0.1.0", "description": "Mostra token usati e dimensione del contesto della chat corrente", "license": "MIT", "types": "./types/index.d.ts" }

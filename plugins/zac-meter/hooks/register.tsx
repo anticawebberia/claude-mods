@@ -3,7 +3,7 @@ import type { EngineInterface, Register, SessionContextUsage, SessionCost, Sessi
 
 import type { Limit, Meter } from '../types'
 
-const meter = atom({ plugin: 'context-meter', key: 'meter' } as const, null)
+const meter = atom({ plugin: 'zac-meter', key: 'meter' } as const, null)
 
 const LABELS: Record<string, string> = { five_hour: '5h', seven_day: '7gg', spend_limit: 'spesa' }
 
