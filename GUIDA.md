@@ -50,6 +50,18 @@ Apri una nuova chat e manda un messaggio qualsiasi: dopo la risposta compare la 
 
 ## Aggiornare
 
+### Automaticamente (consigliato)
+
+Fallo una volta sola, subito dopo l'installazione:
+
+1. In una sessione di Claude Code scrivi `/plugin`.
+2. Apri la scheda **Marketplaces** e seleziona **claude-mods**.
+3. Attiva **auto-update**.
+
+Da quel momento ogni nuova versione di ZacMeter si scarica da sola all'avvio di Claude Code. Quando arriva, compare l'avviso *Plugin updated*: scrivi `/reload-plugins` per usarla subito, oppure si attiva al prossimo avvio.
+
+### A mano
+
 ```
 claude plugin marketplace update claude-mods
 claude plugin update zac-meter
